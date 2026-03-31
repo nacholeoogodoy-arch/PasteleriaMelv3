@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pasteleria Mel | Pastelería Artesanal - Tortas, Cupcakes y Postres</title>
+    <meta name="description"
+        content="Dulce Tentación es una pastelería artesanal especializada en tortas personalizadas, cupcakes, macarons y postres para todo tipo de eventos. Pedidos a domicilio.">
+    <meta name="keywords"
+        content="pastelería, tortas, cupcakes, macarons, postres, dulces, pastelería artesanal, pedidos, eventos">
+    <meta property="og:title" content="Dulce Tentación | Pastelería Artesanal">
+    <meta property="og:description"
+        content="Tortas personalizadas, cupcakes y postres artesanales para todo tipo de eventos.">
+    <meta property="og:image" content="img/hero.jpg">
+    <meta property="og:type" content="website">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-custom sticky-top" aria-label="Navegación principal">
+        <div class="container">
+            <!-- Logo / Marca -->
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-cake2"></i> Dulce <span>Tentación</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain"
+                aria-controls="navbarMain" aria-expanded="false" aria-label="Abrir menú de navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Links del menú -->
+            <div class="collapse navbar-collapse" id="navbarMain">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pages/productos.html">Productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pages/contacto.html">Contacto</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <button class="cart-btn" type="button" data-bs-toggle="offcanvas"
+                            data-bs-target="#cartOffcanvas" aria-label="Abrir carrito de compras">
+                            <i class="bi bi-cart3"></i>
+                            <span class="cart-badge" id="cart-badge" style="display:none">0</span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Hero - Portada principal -->
+    <header class="hero">
+        <!-- Imagen de fondo del hero -->
+        <img src="img/hero.jpg" alt="Mesa con variedad de cupcakes, macarons y pasteles artesanales de Dulce Tentación"
+            class="hero__bg">
+
+        <!-- Contenido del hero -->
+        <div class="hero__content reveal-scale">
+            <h1 class="hero__title">Dulce Tentación</h1>
+            <p class="hero__subtitle">Pastelería artesanal hecha con amor y los mejores ingredientes</p>
+            <a href="pages/productos.html" class="hero__btn">Ver Nuestros Productos</a>
+        </div>
+    </header>
+
+    <section class="features" aria-label="Nuestros valores">
+        <div class="container">
+            <h2 class="features__title reveal-up">¿Por qué elegirnos?</h2>
+            <div class="row">
+
+                <article class="col-md-4 features__item reveal-up">
+                    <div class="feature-icon">
+                        <i class="bi bi-heart-fill" aria-hidden="true"></i>
+                    </div>
+                    <h3>Hecho con Amor</h3>
+                    <p>Cada producto es preparado a mano con dedicación y cariño, usando recetas familiares que se
+                        transmiten por generaciones.</p>
+                </article>
+
+                <article class="col-md-4 features__item reveal-up">
+                    <div class="feature-icon">
+                        <i class="bi bi-star-fill" aria-hidden="true"></i>
+                    </div>
+                    <h3>Ingredientes Premium</h3>
+                    <p>Utilizamos chocolate belga, vainilla de Madagascar, mantequilla francesa y frutas frescas de
+                        productores locales.</p>
+                </article>
+
+                <article class="col-md-4 features__item reveal-up">
+                    <div class="feature-icon">
+                        <i class="bi bi-truck" aria-hidden="true"></i>
+                    </div>
+                    <h3>Entrega a Domicilio</h3>
+                    <p>Llevamos nuestros dulces hasta la puerta de tu casa con empaques especiales que mantienen la
+                        frescura.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de productos destacados -->
+
+    <section class="featured" aria-label="Productos destacados">
+        <div class="container">
+            <h2 class="featured__title reveal-up">Nuestros Favoritos</h2>
+            <div class="row">
+
+                <article class="col-md-6 col-lg-3 reveal-up">
+                    <div class="product-card">
+                        <img src="img/torta-chocolate.jpg"
+                            alt="Torta de chocolate con frutos rojos y glaseado de chocolate oscuro"
+                            class="product-card__img" loading="lazy" width="600" height="600">
+                        <div class="product-card__body">
+                            <h3 class="product-card__name">Torta de Chocolate Belga</h3>
+                            <p class="product-card__desc">Bizcocho húmedo con ganache de chocolate belga al 70% y frutos
+                                rojos frescos.</p>
+                            <span class="product-card__price">$18.500</span>
+                            <button class="add-to-cart-btn" data-name="Torta de Chocolate Belga" data-price="18500"
+                                data-img="img/torta-chocolate.jpg"><i class="bi bi-cart-plus"></i> Agregar al
+                                carrito</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-md-6 col-lg-3 reveal-up">
+                    <div class="product-card">
+                        <img src="img/cupcakes.jpg"
+                            alt="Cupcakes de vainilla con buttercream de colores pastel y chispas decorativas"
+                            class="product-card__img" loading="lazy" width="600" height="600">
+                        <div class="product-card__body">
+                            <h3 class="product-card__name">Cupcakes de Vainilla</h3>
+                            <p class="product-card__desc">Suaves cupcakes de vainilla coronados con buttercream de
+                                colores y decoración artesanal.</p>
+                            <span class="product-card__price">$2.800 c/u</span>
+                            <button class="add-to-cart-btn" data-name="Cupcakes de Vainilla" data-price="2800"
+                                data-img="img/cupcakes.jpg"><i class="bi bi-cart-plus"></i> Agregar al carrito</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-md-6 col-lg-3 reveal-up">
+                    <div class="product-card">
+                        <img src="img/macarons.jpg"
+                            alt="Macarons franceses de colores pastel en tonos rosa, verde, amarillo y lavanda"
+                            class="product-card__img" loading="lazy" width="600" height="600">
+                        <div class="product-card__body">
+                            <h3 class="product-card__name">Macarons Franceses</h3>
+                            <p class="product-card__desc">Delicados macarons con relleno cremoso. Disponibles en 8
+                                sabores diferentes.</p>
+                            <span class="product-card__price">$1.500 c/u</span>
+                            <button class="add-to-cart-btn" data-name="Macarons Franceses" data-price="1500"
+                                data-img="img/macarons.jpg"><i class="bi bi-cart-plus"></i> Agregar al carrito</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-md-6 col-lg-3 reveal-up">
+                    <div class="product-card">
+                        <img src="img/rollos-canela.jpg"
+                            alt="Rollos de canela recién horneados con glaseado de queso crema"
+                            class="product-card__img" loading="lazy" width="600" height="600">
+                        <div class="product-card__body">
+                            <h3 class="product-card__name">Rollos de Canela</h3>
+                            <p class="product-card__desc">Esponjosos rollos de canela recién horneados con glaseado
+                                casero de queso crema.</p>
+                            <span class="product-card__price">$2.200 c/u</span>
+                            <button class="add-to-cart-btn" data-name="Rollos de Canela" data-price="2200"
+                                data-img="img/rollos-canela.jpg"><i class="bi bi-cart-plus"></i> Agregar al
+                                carrito</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Botón para ver todo el catálogo -->
+            <div class="text-center mt-4">
+                <a href="pages/productos.html" class="hero__btn">Ver Todo el Catálogo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección "Sobre nosotros" -->
+
+    <section class="about" aria-label="Sobre nosotros">
+        <div class="container">
+            <h2 class="about__title reveal-up">Nuestra Historia</h2>
+            <div class="row align-items-center">
+
+                <div class="col-lg-6">
+                    <img src="img/nosotros.jpg"
+                        alt="Interior acogedor de la pastelería Dulce Tentación con vitrinas de productos"
+                        class="about__img reveal-left" loading="lazy" width="1200" height="600">
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="about__text reveal-right">
+                        <p class="highlight">Emprendimiento 2026</p>
+                        <p>Comienzo de un pequeño emprendimiento que surge de la pasion de lo dulce y lo creativo que
+                            tenemos en nuestros corazones.</p>
+                        <p>Todo comenzo de una pequeña que veia a su abuela cocinar cosas dulces y saladas, la cual nos
+                            llevo a darle vida a esa pasion de tan chiquita, que gracias a mi abuela puedo dar este gran
+                            paso para empezar.</p>
+                        <a href="pages/contacto.html" class="about__btn">Contáctanos</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Sección de testimonios de clientes -->
+
+    <section class="testimonials" aria-label="Testimonios de clientes">
+        <div class="container">
+            <h2 class="testimonials__title reveal-up">Lo que Dicen Nuestros Clientes</h2>
+            <div class="row">
+
+                <article class="col-md-4">
+                    <div class="testimonials__card reveal-scale">
+                        <p class="quote">La torta de cumpleaños que encargué para mi hija fue espectacular. El diseño
+                            era exactamente lo que pedí y el sabor fue increíble. Todos los invitados preguntaron de
+                            dónde era.</p>
+                        <p class="author">— María González</p>
+                    </div>
+                </article>
+
+                <article class="col-md-4">
+                    <div class="testimonials__card reveal-scale">
+                        <p class="quote">Los macarons de Dulce Tentación son los mejores que probé en mi vida. Tienen la
+                            textura perfecta: crujientes por fuera y suaves por dentro. Los pido siempre para regalar.
+                        </p>
+                        <p class="author">— Carlos Ramírez</p>
+                    </div>
+                </article>
+
+                <article class="col-md-4">
+                    <div class="testimonials__card reveal-scale">
+                        <p class="quote">Pedimos la torta de bodas y superó todas nuestras expectativas. Fue hermosa y
+                            deliciosa. El servicio fue impecable, siempre atentos a cada detalle. Totalmente
+                            recomendados.</p>
+                        <p class="author">— Ana y Pedro Suárez</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- seccion de llamado a la accion -->
+
+    <section class="cta" aria-label="Llamado a la acción">
+        <div class="container">
+            <h2 class="cta__title reveal-up">¿Tenés un evento especial?</h2>
+            <p class="cta__text">Hacemos tortas y mesas dulces personalizadas para cumpleaños, bodas, bautismos y
+                eventos corporativos.</p>
+            <a href="pages/contacto.html" class="cta__btn">Pedí tu Presupuesto</a>
+        </div>
+    </section>
+
+    <!-- Pie de página (Footer) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 text-center text-md-start mb-4 mb-md-0">
+                    <h3 class="footer__title"><i class="bi bi-cake2" aria-hidden="true"></i> Dulce Tentación</h3>
+                    <p class="footer__text">Pastelería artesanal dedicada a crear momentos dulces e inolvidables desde
+                        2015. Cada producto es hecho con amor y los mejores ingredientes.</p>
+                </div>
+
+                <div class="col-md-4 text-center mb-4 mb-md-0">
+                    <h3 class="footer__title">Navegación</h3>
+                    <ul class="list-unstyled footer__text">
+                        <li><a href="index.html" class="footer__link">Inicio</a></li>
+                        <li><a href="pages/productos.html" class="footer__link">Productos</a></li>
+                        <li><a href="pages/contacto.html" class="footer__link">Contacto</a></li>
+                        <li class="nav-item ms-lg-3">
+                            <button class="cart-btn" type="button" data-bs-toggle="offcanvas"
+                                data-bs-target="#cartOffcanvas" aria-label="Abrir carrito de compras">
+                                <i class="bi bi-cart3"></i>
+                                <span class="cart-badge" id="cart-badge" style="display:none">0</span>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 text-center text-md-start">
+                    <h3 class="footer__title">Seguinos</h3>
+                    <div class="footer__social">
+                        <a href="https://www.instagram.com/lapasteleria_demel/" target="_blank"
+                            rel="noopener noreferrer" aria-label="Seguinos en Instagram">
+                            <i class="bi bi-instagram" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"
+                            aria-label="Seguinos en Facebook">
+                            <i class="bi bi-facebook" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://wa.me/5491124028139" target="_blank" rel="noopener noreferrer"
+                            aria-label="Contactanos por WhatsApp">
+                            <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="footer__divider">
+
+            <!-- Copyright -->
+            <p class="footer__copyright">
+                &copy; 2025 <span class="brand-name">Dulce Tentación</span>. Todos los derechos reservados.
+            </p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const fadeElements = document.querySelectorAll('.fade-in');
+            const observer = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            fadeElements.forEach(function (el) {
+                observer.observe(el);
+            });
+        });
+    </script>
+    <div class="offcanvas offcanvas-end cart-offcanvas" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="cartLabel"><i class="bi bi-cart3"></i> Tu Carrito</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar carrito"></button>
+        </div>
+        <div class="offcanvas-body p-0">
+            <div id="cart-empty" class="cart-empty">
+                <i class="bi bi-cart-x"></i>
+                <p>Tu carrito está vacío</p>
+                <small>Agregá productos para hacer tu pedido</small>
+            </div>
+            <div id="cart-items"></div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-footer__total">
+                <span>Total:</span>
+                <span id="cart-total">$0</span>
+            </div>
+            <button id="cart-order-btn" class="cart-footer__btn" data-bs-toggle="modal" data-bs-target="#orderModal"
+                disabled>
+                <i class="bi bi-whatsapp"></i> Hacer Pedido por WhatsApp
+            </button>
+        </div>
+    </div>
+    <div class="modal fade order-modal" id="orderModal" tabindex="-1" aria-labelledby="orderModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="orderModalLabel"><i class="bi bi-bag-check"></i> Confirmar Pedido</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="order-form">
+                        <div class="mb-3">
+                            <label for="order-name" class="form-label">Tu nombre *</label>
+                            <input type="text" class="form-control" id="order-name" placeholder="Ej: María González"
+                                required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="order-phone" class="form-label">Teléfono / WhatsApp *</label>
+                            <input type="tel" class="form-control" id="order-phone" placeholder="Ej: 11 2345-6789"
+                                required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="order-date" class="form-label">Fecha de entrega *</label>
+                            <input type="date" class="form-control" id="order-date" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="order-notes" class="form-label">Notas adicionales</label>
+                            <textarea class="form-control" id="order-notes" rows="3"
+                                placeholder="Dedicatoria, alergias, diseño especial..."></textarea>
+                        </div>
+                        <button type="submit" class="cart-footer__btn w-100">
+                            <i class="bi bi-whatsapp"></i> Enviar Pedido por WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="cart-toast" class="toast cart-toast" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="toast-body" id="cart-toast-body">
+                <i class="bi bi-check-circle"></i> <span></span>
+            </div>
+        </div>
+    </div>
+    <script src="js/animations.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+
+</html>

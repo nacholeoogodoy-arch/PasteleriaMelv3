@@ -1,0 +1,441 @@
+// =============================================
+// Archivo principal de estilos SASS
+// Importa todos los parciales y define estilos generales
+// =============================================
+
+// Importacion de parciales (uso de @import de SASS)
+@import 'variables';
+@import 'mixins';
+@import 'navbar';
+@import 'footer';
+@import 'cart';
+
+// =============================================
+// Estilos globales
+// =============================================
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: $font-body;
+  color: $color-dark-gray;
+  background-color: $color-off-white;
+  line-height: 1.6;
+}
+
+.hero {
+  position: relative;
+  height: 90vh;
+  min-height: 500px;
+  @include flex-center;
+  overflow: hidden;
+
+  &__bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.5);
+  }
+
+  &__content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: $color-white;
+    padding: $spacing-md;
+    max-width: 700px;
+  }
+
+  &__title {
+    font-family: $font-heading;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: $spacing-sm;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
+
+    @include responsive('md') {
+      font-size: 3.5rem;
+    }
+
+    @include responsive('lg') {
+      font-size: 4.2rem;
+    }
+  }
+
+  &__subtitle {
+    @extend %decorative-text;
+    color: $color-white;
+    font-size: 1.2rem;
+    margin-bottom: $spacing-md;
+    opacity: 0.9;
+
+    @include responsive('md') {
+      font-size: 1.5rem;
+    }
+  }
+
+  &__btn {
+    @include custom-button;
+    font-size: 1.1rem;
+    padding: 1rem 2.5rem;
+    border-radius: 50px;
+  }
+}
+
+.features {
+  @include section-padding;
+  background-color: $color-white;
+
+  &__title {
+    @include section-title;
+  }
+
+  &__item {
+    text-align: center;
+    padding: $spacing-md $spacing-sm;
+
+    .feature-icon {
+      font-size: 2.5rem;
+      color: $color-primary;
+      margin-bottom: $spacing-sm;
+    }
+
+    h3 {
+      font-family: $font-heading;
+      font-size: 1.2rem;
+      color: $color-black;
+      margin-bottom: $spacing-xs;
+    }
+
+    p {
+      font-size: 0.95rem;
+      color: $color-medium-gray;
+    }
+  }
+}
+
+.featured {
+  @include section-padding;
+  background-color: $color-light-gray;
+
+  &__title {
+    @include section-title;
+  }
+}
+
+.product-card {
+  @include product-card;
+  margin-bottom: $spacing-md;
+
+  &__img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+  }
+
+  &__body {
+    padding: $spacing-sm;
+  }
+
+  &__name {
+    font-family: $font-heading;
+    font-size: 1.15rem;
+    color: $color-black;
+    margin-bottom: $spacing-xs;
+  }
+
+  &__desc {
+    font-size: 0.9rem;
+    color: $color-medium-gray;
+    margin-bottom: $spacing-xs;
+  }
+
+  &__price {
+    font-weight: 700;
+    color: $color-primary;
+    font-size: 1.1rem;
+  }
+}
+
+.about {
+  @include section-padding;
+  background-color: $color-white;
+
+  &__title {
+    @include section-title;
+  }
+
+  &__img {
+    width: 100%;
+    border-radius: $border-radius-lg;
+    box-shadow: $shadow-medium;
+    margin-bottom: $spacing-md;
+
+    @include responsive('md') {
+      margin-bottom: 0;
+    }
+  }
+
+  &__text {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: $color-dark-gray;
+
+    // Texto con enfasis decorativo
+    .highlight {
+      @extend %decorative-text;
+      font-size: 1.1rem;
+    }
+  }
+
+  &__btn {
+    @include custom-button;
+    margin-top: $spacing-sm;
+  }
+}
+
+.testimonials {
+  @include section-padding;
+  background-color: $color-secondary;
+
+  &__title {
+    @include section-title;
+  }
+
+  &__card {
+    background-color: $color-white;
+    border-radius: $border-radius;
+    padding: $spacing-md;
+    box-shadow: $shadow-light;
+    text-align: center;
+    margin-bottom: $spacing-md;
+
+    .quote {
+      font-size: 1rem;
+      font-style: italic;
+      color: $color-dark-gray;
+      margin-bottom: $spacing-sm;
+      line-height: 1.7;
+
+      &::before {
+        content: '"';
+        font-size: 2rem;
+        color: $color-primary;
+        font-family: $font-heading;
+        line-height: 0;
+        vertical-align: -0.4em;
+        margin-right: 4px;
+      }
+    }
+
+    .author {
+      font-weight: 700;
+      color: $color-accent;
+      font-size: 0.95rem;
+    }
+  }
+}
+
+// Pagina de productos - Catalogo completo
+
+.catalog {
+  @include section-padding;
+
+  &__title {
+    @include section-title;
+  }
+
+  &__subtitle {
+    text-align: center;
+    font-size: 1rem;
+    color: $color-medium-gray;
+    margin-bottom: $spacing-lg;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+.category {
+  margin-bottom: $spacing-xl;
+
+  &__title {
+    font-family: $font-heading;
+    font-size: 1.6rem;
+    color: $color-accent;
+    margin-bottom: $spacing-md;
+    padding-bottom: $spacing-xs;
+    border-bottom: 2px solid $color-primary-light;
+
+    @include responsive('md') {
+      font-size: 1.8rem;
+    }
+  }
+}
+
+.contact {
+  @include section-padding;
+
+  &__title {
+    @include section-title;
+  }
+
+  &__subtitle {
+    text-align: center;
+    font-size: 1rem;
+    color: $color-medium-gray;
+    margin-bottom: $spacing-lg;
+  }
+}
+
+.contact-form {
+  background-color: $color-white;
+  padding: $spacing-md;
+  border-radius: $border-radius-lg;
+  box-shadow: $shadow-medium;
+
+  &__title {
+    font-family: $font-heading;
+    font-size: 1.4rem;
+    color: $color-black;
+    margin-bottom: $spacing-md;
+  }
+
+  .form-control {
+    border: 2px solid $color-primary-light;
+    border-radius: $border-radius;
+    padding: 0.75rem;
+    font-family: $font-body;
+    transition: border-color $transition-fast, box-shadow $transition-fast;
+
+    &:focus {
+      border-color: $color-primary;
+      box-shadow: 0 0 0 3px rgba($color-primary, 0.15);
+    }
+  }
+
+  .form-label {
+    font-weight: 600;
+    color: $color-dark-gray;
+    font-size: 0.9rem;
+  }
+
+  &__btn {
+    @include custom-button;
+    width: 100%;
+    padding: 0.85rem;
+    font-size: 1.05rem;
+    border-radius: $border-radius;
+  }
+}
+
+.contact-info {
+  background-color: $color-primary;
+  color: $color-white;
+  padding: $spacing-md;
+  border-radius: $border-radius-lg;
+  box-shadow: $shadow-medium;
+
+  &__title {
+    font-family: $font-heading;
+    font-size: 1.4rem;
+    margin-bottom: $spacing-md;
+  }
+
+  &__item {
+    display: flex;
+    align-items: flex-start;
+    gap: $spacing-sm;
+    margin-bottom: $spacing-md;
+
+    .icon {
+      font-size: 1.3rem;
+      margin-top: 2px;
+    }
+
+    h4 {
+      font-size: 1rem;
+      margin-bottom: 4px;
+    }
+
+    p {
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+  }
+}
+
+.map-section {
+  @include section-padding;
+  background-color: $color-light-gray;
+
+  &__title {
+    @include section-title;
+  }
+
+  &__container {
+    border-radius: $border-radius-lg;
+    overflow: hidden;
+    box-shadow: $shadow-medium;
+  }
+}
+
+.cta {
+  @include section-padding;
+  background-color: $color-primary;
+  text-align: center;
+  color: $color-white;
+
+  &__title {
+    font-family: $font-heading;
+    font-size: 2rem;
+    margin-bottom: $spacing-xs;
+
+    @include responsive('md') {
+      font-size: 2.5rem;
+    }
+  }
+
+  &__text {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    margin-bottom: $spacing-md;
+  }
+
+  &__btn {
+    @include custom-button($color-white, $color-primary);
+    border-radius: 50px;
+    font-size: 1.1rem;
+
+    &:hover {
+      background-color: $color-secondary;
+      color: $color-primary-dark;
+    }
+  }
+}
+
+.text-primary-custom {
+  color: $color-primary;
+}
+
+.bg-primary-custom {
+  background-color: $color-primary;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity $transition-slow, transform $transition-slow;
+
+  &.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

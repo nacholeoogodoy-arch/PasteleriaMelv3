@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos | Dulce Tentación - Tortas, Cupcakes, Macarons y Más</title>
+    <meta name="description"
+        content="Descubrí nuestro catálogo completo de tortas artesanales, cupcakes decorados, macarons franceses, rollos de canela, donas y tortas para eventos especiales.">
+    <meta name="keywords"
+        content="tortas artesanales, cupcakes, macarons, donas, rollos de canela, torta de bodas, pastelería, postres">
+    <meta property="og:title" content="Productos | Dulce Tentación">
+    <meta property="og:description"
+        content="Catálogo completo de productos artesanales: tortas, cupcakes, macarons y más.">
+    <meta property="og:image" content="img/cupcakes.jpg">
+    <meta property="og:type" content="website">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-custom sticky-top" aria-label="Navegación principal">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <i class="bi bi-cake2"></i> Dulce <span>Tentación</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain"
+                aria-controls="navbarMain" aria-expanded="false" aria-label="Abrir menú de navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMain">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="productos.html">Productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <button class="cart-btn" type="button" data-bs-toggle="offcanvas"
+                            data-bs-target="#cartOffcanvas" aria-label="Abrir carrito de compras">
+                            <i class="bi bi-cart3"></i>
+                            <span class="cart-badge" id="cart-badge" style="display:none">0</span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Encabezado de la página de productos -->
+
+    <main>
+        <section class="catalog" aria-label="Catálogo de productos">
+            <div class="container">
+                <h1 class="catalog__title reveal-up">Nuestros Productos</h1>
+                <p class="catalog__subtitle reveal-up">Cada uno de nuestros productos es elaborado artesanalmente con
+                    ingredientes de primera calidad. Hacé tu pedido con al menos 48 horas de anticipación.</p>
+
+                <!-- Categoría: Tortas -->
+
+                <div class="category">
+                    <h2 class="category__title reveal-up"><i class="bi bi-cake" aria-hidden="true"></i> Tortas
+                        Artesanales</h2>
+                    <div class="row">
+                        <!-- Torta de Chocolate -->
+                        <article class="col-md-6 col-lg-4 reveal-up">
+                            <div class="product-card">
+                                <img src="../img/torta-chocolate.jpg"
+                                    alt="Torta de chocolate belga con frutos rojos y glaseado brillante"
+                                    class="product-card__img" loading="lazy" width="600" height="600">
+                                <div class="product-card__body">
+                                    <h3 class="product-card__name">Torta de Chocolate Belga</h3>
+                                    <p class="product-card__desc">Bizcocho húmedo de cacao con ganache de chocolate
+                                        belga al 70%, decorada con frutos rojos frescos. Ideal para los amantes del
+                                        chocolate intenso.</p>
+                                    <span class="product-card__price">$18.500</span>
+                                    <button class="add-to-cart-btn" data-name="Torta de Chocolate Belga"
+                                        data-price="18500" data-img="../img/torta-chocolate.jpg"><i
+                                            class="bi bi-cart-plus"></i> Agregar al carrito</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Torta de Bodas -->
+                        <article class="col-md-6 col-lg-4 reveal-up">
+                            <div class="product-card">
+                                <img src="../img/torta-bodas.jpg"
+                                    alt="Torta de bodas de tres pisos con fondant blanco y rosas rosa naturales"
+                                    class="product-card__img" loading="lazy" width="600" height="600">
+                                <div class="product-card__body">
+                                    <h3 class="product-card__name">Torta de Bodas</h3>
+                                    <p class="product-card__desc">Elegante torta de tres pisos cubierta en fondant
+                                        blanco, decorada con flores naturales. Disponible en sabores de vainilla,
+                                        chocolate o red velvet.</p>
+                                    <span class="product-card__price">Desde $45.000</span>
+                                    <button class="add-to-cart-btn" data-name="Torta de Bodas" data-price="45000"
+                                        data-img="../img/torta-bodas.jpg"><i class="bi bi-cart-plus"></i> Agregar al
+                                        carrito</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Torta de Frutos Rojos -->
+                        <article class="col-md-6 col-lg-4 reveal-up">
+                            <div class="product-card">
+                                <img src="../img/tarta-de-queso-con-arandanos-800x653.jpg"
+                                    alt="Torta de vainilla con cobertura de frutos rojos y crema chantilly"
+                                    class="product-card__img" loading="lazy" width="600" height="600">
+                                <div class="product-card__body">
+                                    <h3 class="product-card__name">Torta de Frutos Rojos</h3>
+                                    <p class="product-card__desc">Base de vainilla con capas de crema chantilly y
+                                        mermelada casera de frutos rojos. Una combinación fresca y deliciosa para
+                                        cualquier celebración.</p>
+                                    <span class="product-card__price">$16.800</span>
+                                    <button class="add-to-cart-btn" data-name="Torta de Frutos Rojos" data-price="16800"
+                                        data-img="../img/tarta-de-queso-con-arandanos-800x653.jpg"><i
+                                            class="bi bi-cart-plus"></i> Agregar al carrito</button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Categoría: Cupcakes y Muffins  -->
+                <div class="category">
+                    <h2 class="category__title reveal-up"><i class="bi bi-cup-hot" aria-hidden="true"></i> Cupcakes y
+                        Muffins</h2>
+                    <div class="row">
+                        <!-- Cupcakes de Vainilla -->
+                        <article class="col-md-6 col-lg-4 reveal-up">
+                            <div class="product-card">
+                                <img src="../img/cupcakes.jpg"
+                                    alt="Cupcakes de vainilla con buttercream de colores pastel decorados con chispas"
+                                    class="product-card__img" loading="lazy" width="600" height="600">
+                                <div class="product-card__body">
+                                    <h3 class="product-card__name">Cupcakes de Vainilla</h3>
+                                    <p class="product-card__desc">Suaves cupcakes de vainilla con buttercream suizo de
+                                        colores. Perfectos para cumpleaños infantiles y mesas dulces.</p>
+                                    <span class="product-card__price">$2.800 c/u | Docena: $28.000</span>
+                                    <button class="add-to-cart-btn" data-name="Cupcakes de Vainilla" data-price="2800"
+                                        data-img="../img/cupcakes.jpg"><i class="bi bi-cart-plus"></i> Agregar al
+                                        carrito</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Cupcakes de Red Velvet -->
+                        <article class="col-md-6 col-lg-4 reveal-up">
+                            <div class="product-card">
+                                <img src="../img/cupcakes.jpg" alt="Cupcakes red velvet con frosting de queso crema"
+                                    class="product-card__img" loading="lazy" width="600" height="600">
+                                <div class="product-card__body">
+                                    <h3 class="product-card__name">Cupcakes Red Velvet</h3>
+                                    <p class="product-card__desc">El clásico red velvet con frosting de queso crema
+                                        Philadelphia. Color intenso, sabor suave y textura aterciopelada.</p>
+                                    <span class="product-card__price">$3.200 c/u | Docena: $32.000</span>
+                                    <button class="add-to-cart-btn" data-name="Cupcakes Red Velvet" data-price="3200"
+                                        data-img="../img/cupcakes.jpg"><i class="bi bi-cart-plus"></i> Agregar al
+                                        carrito</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Macarons -->
+                        <article class="col-md-6 col-lg-4 reveal-up">
+                            <div class="product-card">
+                                <img src="../img/macarons.jpg"
+                                    alt="Macarons franceses artesanales en colores pastel variados"
+                                    class="product-card__img" loading="lazy" width="600" height="600">
+                                <div class="product-card__body">
+                                    <h3 class="product-card__name">Macarons Franceses</h3>
+                                    <p class="product-card__desc">Elaborados con harina de almendras importada. Sabores
+                                        disponibles: pistacho, frambuesa, chocolate, limón, café, vainilla, dulce de
+                                        leche y frutilla.</p>
+                                    <span class="product-card__price">$1.500 c/u | Caja x12: $15.000</span>
+                                    <button class="add-to-cart-btn" data-name="Macarons Franceses" data-price="1500"
+                                        data-img="../img/macarons.jpg"><i class="bi bi-cart-plus"></i> Agregar al
+                                        carrito</button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Categoría: Dulces y Panadería -->
+                <div class="category">
+                    <h2 class="category__title reveal-up"><i class="bi bi-emoji-smile" aria-hidden="true"></i> Dulces y
+                        Panadería</h2>
+                    <div class="row">
+                        <!-- Rollos de Canela -->
+                        <article class="col-md-6 col-lg-4 reveal-up">
+                            <div class="product-card">
+                                <img src="../img/rollos-canela.jpg"
+                                    alt="Rollos de canela esponjosos recién horneados con glaseado de queso crema"
+                                    class="product-card__img" loading="lazy" width="600" height="600">
+                                <div class="product-card__body">
+                                    <h3 class="product-card__name">Rollos de Canela</h3>
+                                    <p class="product-card__desc">Esponjosos y aromáticos, recién horneados cada mañana.
+                                        Con glaseado casero de queso crema y canela de Ceilán.</p>
+                                    <span class="product-card__price">$2.200 c/u | Media docena: $11.000</span>
+                                    <button class="add-to-cart-btn" data-name="Rollos de Canela" data-price="2200"
+                                        data-img="../img/rollos-canela.jpg"><i class="bi bi-cart-plus"></i> Agregar al
+                                        carrito</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Donas -->
+                        <article class="col-md-6 col-lg-4 reveal-up">
+                            <div class="product-card">
+                                <img src="../img/donas.jpg"
+                                    alt="Donas artesanales con glaseados de colores variados y toppings decorativos"
+                                    class="product-card__img" loading="lazy" width="600" height="600">
+                                <div class="product-card__body">
+                                    <h3 class="product-card__name">Donas Artesanales</h3>
+                                    <p class="product-card__desc">Donas esponjosas con glaseados de chocolate, frutilla,
+                                        vainilla y dulce de leche. Decoradas con toppings crujientes y sprinkles.</p>
+                                    <span class="product-card__price">$1.800 c/u | Docena: $18.000</span>
+                                    <button class="add-to-cart-btn" data-name="Donas Artesanales" data-price="1800"
+                                        data-img="../img/donas.jpg"><i class="bi bi-cart-plus"></i> Agregar al
+                                        carrito</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="col-md-6 col-lg-4 reveal-up">
+                            <div class="product-card">
+                                <img src="../img/macarons.jpg"
+                                    alt="Caja de regalo con selección variada de dulces artesanales"
+                                    class="product-card__img" loading="lazy" width="600" height="600">
+                                <div class="product-card__body">
+                                    <h3 class="product-card__name">Box de Regalo Surtida</h3>
+                                    <p class="product-card__desc">Caja premium con selección de 4 macarons, 2 cupcakes,
+                                        2 donas y 2 rollos de canela. El regalo perfecto para sorprender a alguien
+                                        especial.</p>
+                                    <span class="product-card__price">$12.500</span>
+                                    <button class="add-to-cart-btn" data-name="Box de Regalo Surtida" data-price="12500"
+                                        data-img="../img/macarons.jpg"><i class="bi bi-cart-plus"></i> Agregar al
+                                        carrito</button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta" aria-label="Pedidos personalizados">
+            <div class="container">
+                <h2 class="cta__title reveal-up">¿Necesitás algo especial?</h2>
+                <p class="cta__text">Hacemos pedidos personalizados para cumpleaños, bodas, bautismos, baby showers y
+                    eventos corporativos. Contanos tu idea y la hacemos realidad.</p>
+                <a href="contacto.html" class="cta__btn">Solicitar Presupuesto</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 text-center text-md-start mb-4 mb-md-0">
+                    <h3 class="footer__title"><i class="bi bi-cake2" aria-hidden="true"></i> Dulce Tentación</h3>
+                    <p class="footer__text">Pastelería artesanal dedicada a crear momentos dulces e inolvidables desde
+                        2015.</p>
+                </div>
+
+                <div class="col-md-4 text-center mb-4 mb-md-0">
+                    <h3 class="footer__title">Navegación</h3>
+                    <ul class="list-unstyled footer__text">
+                        <li><a href="../index.html" class="footer__link">Inicio</a></li>
+                        <li><a href="productos.html" class="footer__link">Productos</a></li>
+                        <li><a href="contacto.html" class="footer__link">Contacto</a></li>
+                        <li class="nav-item ms-lg-3">
+                            <button class="cart-btn" type="button" data-bs-toggle="offcanvas"
+                                data-bs-target="#cartOffcanvas" aria-label="Abrir carrito de compras">
+                                <i class="bi bi-cart3"></i>
+                                <span class="cart-badge" id="cart-badge" style="display:none">0</span>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 text-center text-md-start">
+                    <h3 class="footer__title">Seguinos</h3>
+                    <div class="footer__social">
+                        <a href="https://www.instagram.com/lapasteleria_demel/" target="_blank"
+                            rel="noopener noreferrer" aria-label="Seguinos en Instagram"><i class="bi bi-instagram"
+                                aria-hidden="true"></i></a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"
+                            aria-label="Seguinos en Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+                        <a href="https://wa.me/5491124028139" target="_blank" rel="noopener noreferrer"
+                            aria-label="Contactanos por WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="footer__divider">
+            <p class="footer__copyright">&copy; 2026 <span class="brand-name"> Pastelería Mel </span>. Todos los
+                derechos reservados.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <div class="offcanvas offcanvas-end cart-offcanvas" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="cartLabel"><i class="bi bi-cart3"></i> Tu Carrito</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar carrito"></button>
+        </div>
+        <div class="offcanvas-body p-0">
+            <div id="cart-empty" class="cart-empty">
+                <i class="bi bi-cart-x"></i>
+                <p>Tu carrito está vacío</p>
+                <small>Agregá productos para hacer tu pedido</small>
+            </div>
+            <div id="cart-items"></div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-footer__total">
+                <span>Total:</span>
+                <span id="cart-total">$0</span>
+            </div>
+            <button id="cart-order-btn" class="cart-footer__btn" data-bs-toggle="modal" data-bs-target="#orderModal"
+                disabled>
+                <i class="bi bi-whatsapp"></i> Hacer Pedido por WhatsApp
+            </button>
+        </div>
+    </div>
+    <div class="modal fade order-modal" id="orderModal" tabindex="-1" aria-labelledby="orderModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="orderModalLabel"><i class="bi bi-bag-check"></i> Confirmar Pedido</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="order-form">
+                        <div class="mb-3">
+                            <label for="order-name" class="form-label">Tu nombre *</label>
+                            <input type="text" class="form-control" id="order-name" placeholder="Ej: María González"
+                                required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="order-phone" class="form-label">Teléfono / WhatsApp *</label>
+                            <input type="tel" class="form-control" id="order-phone" placeholder="Ej: 11 2345-6789"
+                                required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="order-date" class="form-label">Fecha de entrega *</label>
+                            <input type="date" class="form-control" id="order-date" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="order-notes" class="form-label">Notas adicionales</label>
+                            <textarea class="form-control" id="order-notes" rows="3"
+                                placeholder="Dedicatoria, alergias, diseño especial..."></textarea>
+                        </div>
+                        <button type="submit" class="cart-footer__btn w-100">
+                            <i class="bi bi-whatsapp"></i> Enviar Pedido por WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="cart-toast" class="toast cart-toast" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="toast-body" id="cart-toast-body">
+                <i class="bi bi-check-circle"></i> <span></span>
+            </div>
+        </div>
+    </div>
+    <script src="../js/animations.js"></script>
+    <script src="../js/cart.js"></script>
+</body>
+
+</html>

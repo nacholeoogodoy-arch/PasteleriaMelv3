@@ -1,0 +1,75 @@
+
+@import 'variables';
+@import 'mixins';
+
+.footer {
+  background-color: $color-black;
+  color: $color-medium-gray;
+  padding: $spacing-lg $spacing-sm;
+
+  &__title {
+    font-family: $font-heading;
+    font-size: 1.2rem;
+    color: $color-white;
+    margin-bottom: $spacing-sm;
+  }
+
+  &__text {
+    font-size: 0.9rem;
+    line-height: 1.8;
+  }
+
+  &__link {
+    color: $color-medium-gray;
+    text-decoration: none;
+    transition: color $transition-fast;
+
+    &:hover {
+      color: $color-primary-light;
+    }
+  }
+
+  &__social {
+    @include flex-center;
+    gap: $spacing-sm;
+    margin-top: $spacing-sm;
+
+    a {
+      @include flex-center;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: rgba($color-white, 0.1);
+      color: $color-white;
+      text-decoration: none;
+      font-size: 1.1rem;
+      transition: background-color $transition-fast, transform $transition-fast;
+
+      &:hover {
+        background-color: $color-primary;
+        transform: scale(1.1);
+      }
+    }
+
+    @include responsive('md') {
+      justify-content: flex-start;
+    }
+  }
+
+  &__divider {
+    border-color: rgba($color-white, 0.15);
+    margin: $spacing-md 0;
+  }
+
+  &__copyright {
+    text-align: center;
+    font-size: 0.85rem;
+    color: $color-medium-gray;
+
+    .brand-name {
+      @extend %decorative-text;
+      color: $color-primary-light;
+      font-style: normal;
+    }
+  }
+}
